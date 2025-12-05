@@ -1,4 +1,4 @@
-# ✨ FullStack Chat App ✨
+# ✨ Message Flow ✨
 
 Highlights:
 
